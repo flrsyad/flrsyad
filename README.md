@@ -7,9 +7,9 @@ Junior Developer
 Code for fun
 
 * 🌍  I'm based in Indonesia
-* 🖥️  See my portfolio at [My Little Company](http://satriastudio.web.id)
+* 🖥️  See my portfolio at [Satria Studio](http://satriastudio.web.id)
 * ✉️  You can contact me at [hello@satriastudio.web.id](mailto:hello@satriastudio.web.id)
-* 🚀  I'm currently working on [My Little Company](http://satriastudio.web.id)
+* 🚀  I'm currently working on [Satria Studio](http://satriastudio.web.id)
 * 🧠  I'm currently learning React
 
 <p align="left">
@@ -19,7 +19,6 @@ Code for fun
 ### Socials
 
 <p align="left"> <a href="https://www.github.com/flrsyad" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a></p>
-### Badges
 
 <b>My GitHub Stats</b>
 
